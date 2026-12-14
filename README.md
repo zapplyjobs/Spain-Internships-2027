@@ -162,7 +162,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **HP Inc** | Executive Assistant - CSO Business Management and ISX | Sant Cugat del Valles | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Executive-Assistant---CSO-Business-Management-and-ISX_3171414-1?utm_source=zapply) |
+| **HP Inc** | Executive Assistant - CSO Business Management and ISX | Sant Cugat del Valles | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Executive-Assistant---CSO-Business-Management-and-ISX_3171414-1?utm_source=zapply) |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Spain - Barcelona | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/veeva/a4dfe0a4-c2ef-419e-8e31-45410743ce9d?utm_source=zapply) |
 | **Celonis** | Intern Online Training Translation (Spanish & French speaking) | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003&utm_source=zapply) |
 | **CrowdStrike** | Sales Excellence Elite Intern (Remote, ESP) | Spain - Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
