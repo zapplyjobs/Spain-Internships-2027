@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-185-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
-  <img src="https://img.shields.io/badge/Operations%20%26%20Support-12-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-52-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Total%20Internships-186-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Operations%20%26%20Support-13-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
+  <img src="https://img.shields.io/badge/Companies-53-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -145,6 +145,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ABB** | Internship: Low Voltage Electrification Sales Support - Bizkaia | Trapagaran | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Trapagaran-Bizkaia-Spain/Internship--Low-Voltage-Electrification-Sales-Support---Bizkaia_JR00050599?utm_source=zapply) |
 | **Dandy** | Dental Operations Team Lead | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dandy/6fb17371-996e-4370-8ef1-1d6e5dbfb37b?utm_source=zapply) |
 | **HP Inc** | Project Management Intern – Scrum Master Support | Sant Cugat del Valles | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3977-1?utm_source=zapply) |
+| **Novanta** | Supply Chain Intern | Barcelona | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Barcelona-Spain/Supply-Chain-Intern_R009727-1?utm_source=zapply) |
 | **Air Liquide** | INTERNSHIP OPERATIONS - MEJORA CONTINUA | Spain | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-OPERATIONS---MEJORA-CONTINUA_R10105517?utm_source=zapply) |
 | **HPE** | Business Support & Operations - Part time Intern | Barcelona | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Business-Support---Operations---Part-time-Intern_1217176-1?utm_source=zapply) |
 | **HPE** | HPE Commercial Support - Part time Internship | Las Rozas | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Las-Rozas-Madrid-Spain/HPE-Commercial-Support---Part-time-Internship_1217183-1?utm_source=zapply) |
@@ -161,11 +162,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
-| **Medtronic** | Marketing Intern | Madrid | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Pasante--Graduado--no-tcn-_R83398-1?utm_source=zapply) |
-| **Avis Budget Group** | Mecánico/a de flota Junior | ESP - Barcelona - Cl De La... | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/ESP---Barcelona---Cl-De-La-Selva-9-Mas-Blau-Servico/Mecnico-a-de-flota-Junior_R0192273?utm_source=zapply) |
-| **Dow Jones** | Spring 2027 Internship Program - People Team Intern | Spain - Barcelona, ES | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---People-Team-Intern_Job_Req_56895?utm_source=zapply) |
-| **Dow Jones** | Spring 2027 Internship Program - Product Analyst Intern | Spain - Barcelona, ES | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship---Product-Analyst-Intern_Job_Req_56886?utm_source=zapply) |
+| **Medtronic** | Marketing Intern | Madrid | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Pasante--Graduado--no-tcn-_R83398-1?utm_source=zapply) |
+| **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
+| **Avis Budget Group** | Mecánico/a de flota Junior | ESP - Barcelona - Cl De La... | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/ESP---Barcelona---Cl-De-La-Selva-9-Mas-Blau-Servico/Mecnico-a-de-flota-Junior_R0192273?utm_source=zapply) |
+| **Dow Jones** | Spring 2027 Internship Program - People Team Intern | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---People-Team-Intern_Job_Req_56895?utm_source=zapply) |
+| **Dow Jones** | Spring 2027 Internship Program - Product Analyst Intern | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship---Product-Analyst-Intern_Job_Req_56886?utm_source=zapply) |
 | **HP Inc** | Executive Assistant - CSO Business Management and ISX | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Executive-Assistant---CSO-Business-Management-and-ISX_3171414-1?utm_source=zapply) |
 | **GE Vernova** | Customer Fulfilment Intern | Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Madrid/Customer-Fulfilment-Intern_R5061443-1?utm_source=zapply) |
 | **PricewaterhouseCoopers** | Consultoría de Negocio   Beca   Función Financiera-EPM   Enero 2027 Madrid | Madrid, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Madrid/XMLNAME--Consultora-de-Negocio---Beca---Funcin-Financiera-EPM---Enero-2027-Madrid_779882WD?utm_source=zapply) |
@@ -316,7 +317,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 185 current opportunities from 52 companies**
+**🎯 186 current opportunities from 53 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
