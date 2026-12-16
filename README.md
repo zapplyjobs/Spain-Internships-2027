@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-178-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-179-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-14-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-50-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-51-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -68,7 +68,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56893?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56891?utm_source=zapply) |
 | **Sopra Steria** | FullStack Developer Junior | Valencia, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000165720965?utm_source=zapply) |
-| **Sopra Steria** | Programador/a Cobol Junior con francés | Sevilla, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000164736949?utm_source=zapply) |
 | **HPE** | Cybersecurity Sales & Business - Part time Intern | Las Rozas | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Las-Rozas-Madrid-Spain/Cybersecurity-Sales---Business---Part-time-Intern_1213973-1?utm_source=zapply) |
 | **Monolithic Power Systems** | Software Engineer Intern | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Barcelona-Spain/Software-Engineer-Intern_R-1786?utm_source=zapply) |
 | **PricewaterhouseCoopers** | Consultoría  Beca FY27   Enero / Febrero   Barcelona   Business Security Solutions | Barcelona, ES | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Barcelona/Consultora--Beca-FY27---Enero---Febrero---Barcelona---Business-Security-Solutions_772865WD?utm_source=zapply) |
@@ -135,7 +134,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **ABB** | Internship: Sales Support – ABB Drives (MODP) | Sevilla | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Sevilla-Sevilla-Spain/Internship--Sales-Support---ABB-Drives--MODP-_JR00056818?utm_source=zapply) |
+| **ABB** | Internship: Sales Support – ABB Drives (MODP) | Sevilla | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Sevilla-Sevilla-Spain/Internship--Sales-Support---ABB-Drives--MODP-_JR00056818?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Tech Operations Intern | Spain - Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Tech-Operations-Intern_Job_Req_56894?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Intern - FSP Clinical Operations | Madrid | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/Intern---FSP-Clinical-Operations_R-01371654?utm_source=zapply) |
 | **Merck & Co.** | Beca Revenue Operations | ESP - Madrid - Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Madrid---Madrid-Josefa-Valcarcel/Beca-Revenue-Operations_R430356-1?utm_source=zapply) |
@@ -160,9 +159,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Thomson Reuters** | Sales Development Representative (German Speaking) | Madrid Madrid, ES | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Spain-Madrid-Madrid/Sales-Development-Representative--German-Speaking-_JREQ206495?utm_source=zapply) |
-| **PricewaterhouseCoopers** | TLS   Beca Laboral Bilbao | Bilbao, ES | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Bilbao/TLS---Beca-Laboral-Bilbao_780127WD?utm_source=zapply) |
-| **Dow Jones** | Spring 2027 Internship Program - Data, Risk & Research Intern | Spain - Barcelona, ES | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Data--Risk---Research-Intern_Job_Req_56878?utm_source=zapply) |
+| **Thomson Reuters** | Sales Development Representative (German Speaking) | Madrid Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Spain-Madrid-Madrid/Sales-Development-Representative--German-Speaking-_JREQ206495?utm_source=zapply) |
+| **PricewaterhouseCoopers** | TLS   Beca Laboral Bilbao | Bilbao, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Bilbao/TLS---Beca-Laboral-Bilbao_780127WD?utm_source=zapply) |
+| **Dow Jones** | Spring 2027 Internship Program - Data, Risk & Research Intern | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Data--Risk---Research-Intern_Job_Req_56878?utm_source=zapply) |
 | **Geotab** | Solutions Engineering Intern - Madrid | Madrid | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5462482008?utm_source=zapply) |
 | **Cohere** | Solutions Architect, Spain | Spain, ES | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903?utm_source=zapply) |
 | **PricewaterhouseCoopers** | Consultoría de Negocio   Beca   Función Financiera-EPM   Enero 2027 Madrid | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Madrid/XMLNAME--Consultora-de-Negocio---Beca---Funcin-Financiera-EPM---Enero-2027-Madrid_779882WD?utm_source=zapply) |
@@ -185,7 +184,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Veolia Environnement SA** | Ingeniera/o Junior Mercados Energéticos Compra Gas y Electricidad Bizkaia | Zamudio, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166417561?utm_source=zapply) |
 | **Hudl** | Sales Development Representative | Barcelona | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8467381?utm_source=zapply) |
 | **Deutsche Bank** | Wealth Management Junior Specialist (f/m/x) | MALAGA O.P., ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://db.wd3.myworkdayjobs.com/DBWebsite/job/MALAGA-OP/Wealth-Management-Junior-Specialist--f-m-x-_R0459863?utm_source=zapply) |
-| **Perk (ex-TravelPerk)** | SDR Team Lead - Benelux & Nordics | Barcelona, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/a5cfc1e0-40ce-4fd8-a842-adfa25d979a9?utm_source=zapply) |
+| **Perk (ex-TravelPerk)** | SDR Team Lead - Benelux & Nordics | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/a5cfc1e0-40ce-4fd8-a842-adfa25d979a9?utm_source=zapply) |
 | **Hilton** | Food and Drinks Intern | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233081?utm_source=zapply) |
 | **Hilton** | Reservations Intern | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/234069?utm_source=zapply) |
 | **GE Vernova** | Intern Consulting Application Engineer | Zamudio, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Intern-Consulting-Application-Engineer_R5058654-1?utm_source=zapply) |
@@ -214,7 +213,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Microsoft** | Research Intern - Gray Systems Lab (GSL) | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557050112?utm_source=zapply) |
 | **Celonis** | Executive Assistant | Madrid | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8005089003?gh_jid=8005089003&utm_source=zapply) |
 | **Honeywell** | Intern/Becario - Application Sales Engineer (m/f/d) | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161173?utm_source=zapply) |
+| **Bureau Veritas** | Cordoba Becarioa administrativo | Spain | First seen 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Becarioa-administrativo/1453069633/?utm_source=zapply) |
 | **Commvault** | Sales Development Representative (German/English Speaker) | Madrid | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/commvault/jobs/5464911008?utm_source=zapply) |
+| **Bureau Veritas** | Alcobendas Prácticas RRHH | Spain | First seen 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Alcobendas-Pr%C3%A1cticas-RRHH/1451585733/?utm_source=zapply) |
 | **Bosch Group** | Estudiante en prácticas – departamento de Industria 4.0 y digitalización | Madrid, ES | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000157427674?utm_source=zapply) |
 | **Bosch Group** | Prácticas en Laboratorio de Calidad | Madrid, ES | 2026-10-08 | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000154434089?utm_source=zapply) |
 | **Fortinet** | Field Marketing Intern (Marketing Specialist) | Madrid | 2026-10-06 | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24551?utm_source=zapply) |
@@ -310,7 +311,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 178 current opportunities from 50 companies**
+**🎯 179 current opportunities from 51 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
