@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-193-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
-  <img src="https://img.shields.io/badge/Operations%20%26%20Support-14-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-52-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Total%20Internships-194-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Operations%20%26%20Support-15-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
+  <img src="https://img.shields.io/badge/Companies-53-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -147,6 +147,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Merck & Co.** | Beca Revenue Operations | ESP - Madrid - Madrid, ES | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Madrid---Madrid-Josefa-Valcarcel/Beca-Revenue-Operations_R430356-1?utm_source=zapply) |
 | **ABB** | Internship: Low Voltage Electrification Sales Support - Bizkaia | Trapagaran | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Trapagaran-Bizkaia-Spain/Internship--Low-Voltage-Electrification-Sales-Support---Bizkaia_JR00050599?utm_source=zapply) |
 | **HP Inc** | Project Management Intern – Scrum Master Support | Sant Cugat del Valles | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3977-1?utm_source=zapply) |
+| **Novanta** | Supply Chain Intern | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Barcelona-Spain/Supply-Chain-Intern_R009727-1?utm_source=zapply) |
 | **PricewaterhouseCoopers** | Beca– Real Estate Técnico | Madrid, ES | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Madrid/Beca--Real-Estate-Tcnico_771110WD?utm_source=zapply) |
 | **HPE** | Business Support & Operations - Part time Intern | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Business-Support---Operations---Part-time-Intern_1217176-1?utm_source=zapply) |
 | **HPE** | Data Services Business Support - Part Time Internship | Las Rozas | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Las-Rozas-Madrid-Spain/Data-Services-Business-Support---Part-Time-Internship_1217184-1?utm_source=zapply) |
@@ -163,20 +164,20 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
+| **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
+| **GE Vernova** | Alarm Persistence and Recovery Architecture Internship | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-2?utm_source=zapply) |
+| **GE Vernova** | Redefinition of Parameter Architecture for Controls Internship | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Redefinition-of-Parameter-Architecture-for-Controls-Internship_R5062079-2?utm_source=zapply) |
+| **GE Vernova** | Cost Modeling Intern | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Madrid/Cost-Modeling-Intern_R5062173?utm_source=zapply) |
 | **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
 | **Agilent Technologies** | EMEA BioPharma & Life Sciences Technical Marketing Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Applied Markets Technical Marketing Intern (Engineering   Energy & Materials, 12-month... | Spain-Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Applied-Markets-Technical-Marketing-Intern--Engineering---Energy---Materials--12-month-internship--May-2027-_4041468?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Marketing Communications & Content Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Communications---Content-Intern--12-month-internship-_4041459?utm_source=zapply) |
-| **GE Vernova** | Cost Modeling Intern | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Madrid/Cost-Modeling-Intern_R5062173?utm_source=zapply) |
-| **GE Vernova** | Alarm Persistence and Recovery Architecture Internship | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-2?utm_source=zapply) |
-| **GE Vernova** | Redefinition of Parameter Architecture for Controls Internship | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Redefinition-of-Parameter-Architecture-for-Controls-Internship_R5062079-2?utm_source=zapply) |
 | **GitLab** | Solutions Architect - ESP | Spain | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8992216002?utm_source=zapply) |
 | **Perk (ex-TravelPerk)** | Enterprise Sales Associate - UKI | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/ea314e17-041c-4ff7-995b-68e9a376b89e?utm_source=zapply) |
+| **PTC** | Business Development Representative - DACH | Barcelona | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
 | **Teledyne** | CAD Design Engineer Intern | Spain- Sevilla, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/CAD-Design-Engineer-Intern_REQ38387?utm_source=zapply) |
 | **Teledyne** | Analog Mixed Signal Design Engineer Intern | Spain- Sevilla, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Engineer-Intern_REQ38390?utm_source=zapply) |
 | **Teledyne** | Analog Mixed Signal Design Intern | Spain- Sevilla, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Intern_REQ38391?utm_source=zapply) |
-| **PTC** | Business Development Representative - DACH | Barcelona | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
 | **Bristol Myers Squibb** | Beca -  Business Transformation & Capabilities | Madrid, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Madrid/Beca----Business-Transformation---Capabilities_R1609680?utm_source=zapply) |
 | **Abbott** | Junior Field Technical Engineer - NMD - Madrid - Sur - TEMPORAL | Spain - Madrid, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Junior-Field-Technical-Engineer---NMD---Madrid---Sur---TEMPORAL_31169347-1?utm_source=zapply) |
 | **TD Synnex** | Prácticas Máster en Prevención de Riesgos Laborales (QEHS) | Alovera Spain, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Alovera-Spain/Prcticas-Mster-en-Prevencin-de-Riesgos-Laborales--QEHS-_R58228?utm_source=zapply) |
@@ -323,7 +324,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 193 current opportunities from 52 companies**
+**🎯 194 current opportunities from 53 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
