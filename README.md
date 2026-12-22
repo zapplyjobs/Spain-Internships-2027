@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-188-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-187-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-14-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-52-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-51-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -96,7 +96,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona, ES | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889?utm_source=zapply) |
+| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona, ES | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889?utm_source=zapply) |
 | **HP Inc** | Data Analytics & Automation Intern | Sant Cugat del Valles | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2?utm_source=zapply) |
 | **Air Liquide** | Data Analyst Internship (M/F) | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/Data-Analyst-Internship--M-F-_R10101926?utm_source=zapply) |
 | **HP Inc** | Electronics Engineering & Business Analytics Intern - Procurement | Sant Cugat del Valles | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Electronics-Engineering---Business-Analytics-Intern---Procurement_UNI4119-1?utm_source=zapply) |
@@ -160,9 +160,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
+| **Johnson & Johnson** | Internship Business Finance | Madrid | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Madrid-Spain/Internship-Business-Finance_R-103997?utm_source=zapply) |
+| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
 | **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
-| **Johnson & Johnson** | Internship Business Finance | Madrid | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Madrid-Spain/Internship-Business-Finance_R-103997?utm_source=zapply) |
 | **Agilent Technologies** | EMEA BioPharma & Life Sciences Technical Marketing Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Applied Markets Technical Marketing Intern (Engineering   Energy & Materials, 12-month... | Spain-Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Applied-Markets-Technical-Marketing-Intern--Engineering---Energy---Materials--12-month-internship--May-2027-_4041468?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Marketing Communications & Content Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Communications---Content-Intern--12-month-internship-_4041459?utm_source=zapply) |
@@ -174,7 +174,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Teledyne** | CAD Design Engineer Intern | Spain- Sevilla, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/CAD-Design-Engineer-Intern_REQ38387?utm_source=zapply) |
 | **Teledyne** | Analog Mixed Signal Design Engineer Intern | Spain- Sevilla, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Engineer-Intern_REQ38390?utm_source=zapply) |
 | **Teledyne** | Analog Mixed Signal Design Intern | Spain- Sevilla, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Intern_REQ38391?utm_source=zapply) |
-| **PTC** | Business Development Representative - DACH | Barcelona | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
 | **Bristol Myers Squibb** | Beca -  Business Transformation & Capabilities | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Madrid/Beca----Business-Transformation---Capabilities_R1609680?utm_source=zapply) |
 | **Abbott** | Junior Field Technical Engineer - NMD - Madrid - Sur - TEMPORAL | Spain - Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Junior-Field-Technical-Engineer---NMD---Madrid---Sur---TEMPORAL_31169347-1?utm_source=zapply) |
 | **PricewaterhouseCoopers** | TLS   Beca Laboral Sevilla 2027 | Sevilla, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Sevilla/TLS---Beca-Laboral-Sevilla-2026_741752WD?utm_source=zapply) |
@@ -321,7 +320,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 188 current opportunities from 52 companies**
+**🎯 187 current opportunities from 51 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
