@@ -16,9 +16,9 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-187-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-186-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-14-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-53-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-52-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain - Barcelona, ES | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
+| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
 | **Hitachi** | JUNIOR PROJECT MANAGER | Madrid | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/PROJECT-MANAGER_R0135809?utm_source=zapply) |
 | **Lyft** | Recruiting Coordinator (m/f/d) | Barcelona | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002&utm_source=zapply) |
 | **Hudl** | Solutions Consultant I | Barcelona | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8493210?utm_source=zapply) |
@@ -206,17 +206,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Veolia Environnement SA** | Ingeniera/o Junior Mercados Energéticos Compra Gas y Electricidad Bizkaia | Zamudio, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166417561?utm_source=zapply) |
 | **Hudl** | Sales Development Representative | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8467381?utm_source=zapply) |
 | **Deutsche Bank** | Wealth Management Junior Specialist (f/m/x) | MALAGA O.P., ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://db.wd3.myworkdayjobs.com/DBWebsite/job/MALAGA-OP/Wealth-Management-Junior-Specialist--f-m-x-_R0459863?utm_source=zapply) |
-| **Perk (ex-TravelPerk)** | SDR Team Lead - Benelux & Nordics | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/a5cfc1e0-40ce-4fd8-a842-adfa25d979a9?utm_source=zapply) |
 | **Hilton** | Food and Drinks Intern | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233081?utm_source=zapply) |
 | **Hilton** | Reservations Intern | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/234069?utm_source=zapply) |
 | **Merck & Co.** | Beca en Customer Digital Excellence | ESP - Madrid - Madrid, ES | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Madrid---Madrid-Josefa-Valcarcel/Beca-en-Customer-Digital-Excellence_R430359-1?utm_source=zapply) |
 | **Cummins** | Student Intern – Service | San Fernando de Henares | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443404?utm_source=zapply) |
+| **Philips** | EI Intern 2 | Madrid, ES | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Madrid/EI-Intern-2_595220?utm_source=zapply) |
 | **Analog Devices** | Software QA Intern | Spain | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Software-QA-Intern_R267125?utm_source=zapply) |
 | **Analog Devices** | Layout Designer Intern | Spain | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Layout-Designer-Intern_R267124?utm_source=zapply) |
 | **Analog Devices** | Product Applications Intern | Spain | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Product-Applications-Intern_R267089?utm_source=zapply) |
 | **Cisco** | Sales Legal Intern | Madrid | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Madrid-Spain/Sales-Legal-Intern_2024774?utm_source=zapply) |
-| **Philips** | EI Intern 2 | Madrid, ES | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Madrid/EI-Intern-2_595220?utm_source=zapply) |
-| **Iberdrola** | 🎓🔋⚡Programa Prácticas Alumni 2027 | Spain Madrid, ES +11 more | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Madrid/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158?utm_source=zapply) |
 | **TD Synnex** | Prácticas en Backoffice de Ventas (Microsoft) | Barcelona | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Prcticas-en-Backoffice-de-Ventas--Microsoft-_R57280?utm_source=zapply) |
 | **Hitachi** | Hitachi Rail Talent Programme - Beca en Recursos Humanos | Madrid | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/Hitachi-Rail-Talent-Programme---Beca-en-Recursos-Humanos_R0152249?utm_source=zapply) |
 | **Stryker** | HR Transformation Intern | Alcobendas | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Alcobendas-Spain/HR-Transformation-Intern_R575042?utm_source=zapply) |
@@ -320,7 +318,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 187 current opportunities from 53 companies**
+**🎯 186 current opportunities from 52 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
