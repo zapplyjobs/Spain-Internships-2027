@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
+| **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
 | **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
 | **Johnson & Johnson** | Internship Business Finance | Madrid | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Madrid-Spain/Internship-Business-Finance_R-103997?utm_source=zapply) |
 | **Agilent Technologies** | EMEA BioPharma & Life Sciences Technical Marketing Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465?utm_source=zapply) |
