@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Hitachi** | JUNIOR PROJECT MANAGER | Madrid | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/PROJECT-MANAGER_R0135809?utm_source=zapply) |
+| **Hitachi** | JUNIOR PROJECT MANAGER | Madrid | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/PROJECT-MANAGER_R0135809?utm_source=zapply) |
 | **Lyft** | Recruiting Coordinator (m/f/d) | Barcelona | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002&utm_source=zapply) |
 | **Hudl** | Solutions Consultant I | Barcelona | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8493210?utm_source=zapply) |
 | **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
