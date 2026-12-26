@@ -169,7 +169,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Bureau Veritas** | Alcobendas Prácticas RRHH | Spain | First seen 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Alcobendas-Pr%C3%A1cticas-RRHH/1451585733/?utm_source=zapply) |
+| **Bureau Veritas** | Alcobendas Prácticas RRHH | Spain | First seen 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Alcobendas-Pr%C3%A1cticas-RRHH/1451585733/?utm_source=zapply) |
 | **Sopra Steria** | Consultor Desarrollo Sostenibilidad Junior | Valencia, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168890899?utm_source=zapply) |
 | **Sopra Steria** | Ingeniero/a pruebas junior con inglés alto B2/C1 | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168888880?utm_source=zapply) |
 | **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
