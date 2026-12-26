@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Sopra Steria** | FullStack Developer Junior | Valencia, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168777015?utm_source=zapply) |
+| **Sopra Steria** | FullStack Developer Junior | Valencia, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168777015?utm_source=zapply) |
 | **Akamai Technologies** | Software Engineering Intern | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4902?utm_source=zapply) |
 | **Akamai Technologies** | Intern - Software Engineering Operations | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4892?utm_source=zapply) |
 | **Microsoft** | Software Engineering INTERN | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138795?utm_source=zapply) |
