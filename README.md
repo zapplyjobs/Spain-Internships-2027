@@ -16,7 +16,7 @@
 <p align="center">🚀 Internships and entry-level programs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Internships-196-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
+  <img src="https://img.shields.io/badge/Total%20Internships-195-3FB950?style=flat&logo=briefcase" height="30" alt="Total Internships">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-16-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-51-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -169,7 +169,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Stryker** | Sales Associate | Santander | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
+| **Stryker** | Sales Associate | Santander | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
 | **Bureau Veritas** | Alcobendas Prácticas RRHH | Spain | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Alcobendas-Pr%C3%A1cticas-RRHH/1451585733/?utm_source=zapply) |
 | **Sopra Steria** | Consultor Desarrollo Sostenibilidad Junior | Valencia, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168890899?utm_source=zapply) |
 | **Sopra Steria** | Ingeniero/a pruebas junior con inglés alto B2/C1 | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168888880?utm_source=zapply) |
@@ -185,10 +185,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Emerson Electric** | Executive Assistant | MADRID | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012347?utm_source=zapply) |
 | **Air Liquide** | INTERNSHIP CONTROL DE GESTIÓN | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INTERNSHIP-CONTROL-DE-GESTIN_R10107716?utm_source=zapply) |
 | **GE Vernova** | Redefinition of Parameter Architecture for Controls Internship | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Redefinition-of-Parameter-Architecture-for-Controls-Internship_R5062079-2?utm_source=zapply) |
-| **GE Vernova** | Alarm Persistence and Recovery Architecture Internship | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-2?utm_source=zapply) |
-| **Agilent Technologies** | EMEA BioPharma & Life Sciences Technical Marketing Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Applied Markets Technical Marketing Intern (Engineering   Energy & Materials, 12-month... | Spain-Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Applied-Markets-Technical-Marketing-Intern--Engineering---Energy---Materials--12-month-internship--May-2027-_4041468?utm_source=zapply) |
 | **Agilent Technologies** | EMEA Marketing Communications & Content Intern (12-month internship, July 2027) | Spain-Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Communications---Content-Intern--12-month-internship-_4041459?utm_source=zapply) |
+| **Agilent Technologies** | EMEA BioPharma & Life Sciences Technical Marketing Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465?utm_source=zapply) |
+| **GE Vernova** | Alarm Persistence and Recovery Architecture Internship | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-2?utm_source=zapply) |
 | **GitLab** | Solutions Architect - ESP | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8992216002?utm_source=zapply) |
 | **Perk (ex-TravelPerk)** | Enterprise Sales Associate - UKI | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/ea314e17-041c-4ff7-995b-68e9a376b89e?utm_source=zapply) |
 | **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
@@ -209,7 +209,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Geotab** | Solutions Engineering Intern - Madrid | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5462482008?utm_source=zapply) |
 | **Cohere** | Solutions Architect, Spain | Spain, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903?utm_source=zapply) |
 | **Medtronic** | Marketing Intern | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Pasante--Graduado--no-tcn-_R83398-1?utm_source=zapply) |
-| **HP Inc** | Executive Assistant - CSO Business Management and ISX | Sant Cugat del Valles | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Executive-Assistant---CSO-Business-Management-and-ISX_3171414-1?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - People Team Intern | Spain - Barcelona, ES | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---People-Team-Intern_Job_Req_56895?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Product Analyst Intern | Spain - Barcelona, ES | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship---Product-Analyst-Intern_Job_Req_56886?utm_source=zapply) |
 | **Celonis** | Graduated Internship Global Customer Transformation (12 months) | Madrid | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003&utm_source=zapply) |
@@ -329,7 +328,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 196 current opportunities from 51 companies**
+**🎯 195 current opportunities from 51 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
