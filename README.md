@@ -169,7 +169,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Stryker** | Sales Associate | Santander | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
+| **Stryker** | Sales Associate | Santander | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
 | **Bureau Veritas** | Cordoba Becarioa administrativo | Spain | First seen 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Becarioa-administrativo/1453069633/?utm_source=zapply) |
 | **Bureau Veritas** | Alcobendas Prácticas RRHH | Spain | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Alcobendas-Pr%C3%A1cticas-RRHH/1451585733/?utm_source=zapply) |
 | **Sopra Steria** | Consultor Desarrollo Sostenibilidad Junior | Valencia, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168890899?utm_source=zapply) |
